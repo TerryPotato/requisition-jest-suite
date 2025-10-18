@@ -1,0 +1,9 @@
+{
+  "id": "REQ-001",
+  "items": [
+    { "name": "Laptop", "price": 20000, "quantity": 1 },
+    { "name": "Mouse",  "price": 300,   "quantity": 2 }
+  ],
+  "total": 20600,
+  "approved": false
+}
